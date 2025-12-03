@@ -1,0 +1,27 @@
+# ----------------------------------
+# 1. IDE and OS Files
+# ----------------------------------
+# Ignore macOS system files
+.DS_Store
+# Ignore VS Code settings/history files
+.vscode/
+
+# ----------------------------------
+# 2. Java/Maven Build Files (CRITICAL)
+# ----------------------------------
+# Compiled files (*.class) and JNI files
+*.class
+*.jar
+*.war
+*.ear
+# Maven build directory
+/target/
+# Compiled native libraries
+# *.dll
+# *.so
+
+# ----------------------------------
+# 3. Project Specific Files
+# ----------------------------------
+# The encrypted vault data file (You do not want to track user data!)
+vault.bin
